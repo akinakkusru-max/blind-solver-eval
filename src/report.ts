@@ -24,9 +24,16 @@ export function renderReport(result: AuditResult, score?: Scorecard, title = 'Au
   }
   out.push('', `${flagged.length} of ${result.verdicts.length} items flagged.`, '');
 
-  out.push('## Solver agreement with the published key', '');
-  for (const s of result.solverAgreement) out.push(`- ${s.name}: ${s.agree}/${s.total}`);
-  out.push('');
+  if (result.solverAgreement.length > 0) {
+    out.push('## Solver agreement with the published key', '');
+    for (const s of result.solverAgreement) out.push(`- ${s.name}: ${s.agree}/${s.total}`);
+    out.push('');
+  } else {
+    out.push(
+      '> Rules-only mode: no LLM solvers ran, so wrong keys and ambiguous items were **not** checked.',
+      '> Only give-away options (cue leaks) are reported. Run with `--live` for the full audit.', '',
+    );
+  }
 
   out.push('## Rule-based surface bots (no language knowledge)', '', strategyTable(result.surface), '');
   if (result.optionsOnly.length > 0) {

@@ -3,3 +3,5 @@ node_modules/
 .env.*
 !.env.example
 reports/live-*
+reports/rules.md
+reports/ci-*

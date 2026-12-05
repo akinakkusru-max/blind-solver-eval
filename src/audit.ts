@@ -11,6 +11,26 @@ export interface AuditResult {
   solverAgreement: { name: string; agree: number; total: number }[];
 }
 
+function surfaceTable(items: Item[]): StrategyResult[] {
+  const chance = chanceRate(items.map((it) => it.options.length));
+  return surfaceBots.map((b) => {
+    const hits = items.reduce((s, it) => s + expectedHit(b.pick(it), it.key), 0);
+    return judge(b.name, Math.round(hits), items.length, chance);
+  });
+}
+
+/**
+ * No-key mode: only the rule-based checks. Free and offline, so anyone can run
+ * it on their own test. It cannot find wrong keys or ambiguous items.
+ */
+export function runRulesOnly(items: Item[]): AuditResult {
+  const verdicts = items.map((it) => {
+    const cues = cueSignals(it);
+    return { id: it.id, flags: cues.length ? (['cue-leak'] as Flag[]) : [], reasons: cues };
+  });
+  return { verdicts, surface: surfaceTable(items), optionsOnly: [], solverAgreement: [] };
+}
+
 /** Key must be at least this many times longer than the next-longest option. */
 export const LENGTH_GAP = 2;
 
@@ -81,10 +101,7 @@ export async function runAudit(
   });
 
   const chance = chanceRate(items.map((it) => it.options.length));
-  const surface = surfaceBots.map((b) => {
-    const hits = items.reduce((s, it) => s + expectedHit(b.pick(it), it.key), 0);
-    return judge(b.name, Math.round(hits), items.length, chance);
-  });
+  const surface = surfaceTable(items);
 
   const optionsResults: StrategyResult[] = [];
   for (const s of optionsOnly) {

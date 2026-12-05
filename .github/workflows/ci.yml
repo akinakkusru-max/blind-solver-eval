@@ -15,3 +15,5 @@ jobs:
       - run: npm run typecheck
       - run: npm test
       - run: npm run audit
+      - run: npm run audit:en
+      - run: node bin/blind-solver-eval.mjs examples/sample.csv --out reports/ci-rules.md

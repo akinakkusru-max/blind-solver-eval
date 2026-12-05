@@ -4,43 +4,40 @@
 
 | Item | Flags | Why |
 |---|---|---|
-| q01 | cue-leak | key is 2.0x longer than any other option; only the key repeats words from the stem |
-| q08 | cue-leak | key is 4.8x longer than any other option; only the key repeats words from the stem |
-| q09 | suspect-key | all 2 solvers chose 1, key is 3 |
-| q10 | suspect-key | all 2 solvers chose 0, key is 1 |
-| q11 | cue-leak | key is 4.2x longer than any other option; only the key repeats words from the stem |
-| q15 | cue-leak | key is 5.6x longer than any other option; only the key repeats words from the stem |
-| q16 | suspect-key | all 2 solvers chose 0, key is 1 |
-| q17 | cue-leak | key is 5.5x longer than any other option; only the key repeats words from the stem |
-| q23 | suspect-key, ambiguous | all 2 solvers chose 2, key is 1; acceptable per solver: [1,2] [1,2] |
-| q24 | ambiguous | acceptable per solver: [0,1] [0,1] |
-| q28 | suspect-key, ambiguous, cue-leak | all 2 solvers chose 2, key is 3; acceptable per solver: [2,3] [2,3]; key is 2.5x longer than any other option |
-| q36 | cue-leak | key is 7.0x longer than any other option |
-| q37 | suspect-key | all 2 solvers chose 2, key is 0 |
-| q38 | ambiguous | acceptable per solver: [1,2] [1,2] |
-| q39 | suspect-key | all 2 solvers chose 2, key is 3 |
+| q01 | ambiguous, solver-split | acceptable per solver: [1,2] [1,2]; choices 2/1, key 2 |
+| q02 | cue-leak | key is 7.8x longer than any other option; only the key repeats words from the stem |
+| q03 | suspect-key | all 2 solvers chose 0, key is 3 |
+| q04 | suspect-key | all 2 solvers chose 3, key is 0 |
+| q07 | suspect-key | all 2 solvers chose 0, key is 2 |
+| q10 | ambiguous | acceptable per solver: [1,2] [1,2] |
+| q11 | suspect-key | all 2 solvers chose 3, key is 0 |
+| q13 | cue-leak | key is 6.6x longer than any other option |
+| q14 | ambiguous | acceptable per solver: [1,2] [1,2] |
+| q15 | ambiguous | acceptable per solver: [1,2] [1,2] |
+| q16 | cue-leak | key is 4.9x longer than any other option |
+| q21 | cue-leak | key is 5.1x longer than any other option; only the key repeats words from the stem |
 
-15 of 40 items flagged.
+12 of 24 items flagged.
 
 ## Solver agreement with the published key
 
-- solver-a: 33/40
-- solver-b: 33/40
+- solver-a: 20/24
+- solver-b: 19/24
 
 ## Rule-based surface bots (no language knowledge)
 
 | Strategy | Hits | Rate | Chance | p (one-sided) | Leak? |
 |---|---|---|---|---|---|
-| longest-option | 15/40 | 38% | 25% | 0.054 | no |
-| shortest-option | 7/40 | 18% | 25% | 0.904 | no |
-| length-outlier | 14/40 | 35% | 25% | 0.103 | no |
-| stem-overlap | 14/40 | 35% | 25% | 0.103 | no |
+| longest-option | 6/24 | 25% | 25% | 0.578 | no |
+| shortest-option | 5/24 | 21% | 25% | 0.753 | no |
+| length-outlier | 6/24 | 25% | 25% | 0.578 | no |
+| stem-overlap | 8/24 | 33% | 25% | 0.234 | no |
 
 ## Options-only LLM (stem hidden)
 
 | Strategy | Hits | Rate | Chance | p (one-sided) | Leak? |
 |---|---|---|---|---|---|
-| options-only | 21/40 | 53% | 25% | 0.000 | **yes** |
+| options-only | 15/24 | 63% | 25% | 0.000 | **yes** |
 
 > A model that knows the language can often pick the right inflected form without the stem.
 > Read this row as "how much the options alone give away to a fluent reader", not as a defect count.
@@ -49,9 +46,9 @@
 
 | Planted flaw | Caught | Missed |
 |---|---|---|
-| wrong-key | 5/6 | q30 |
+| wrong-key | 4/4 | - |
 | two-correct | 4/4 | - |
-| cue-leak | 6/6 | - |
+| cue-leak | 4/4 | - |
 
-False alarms on clean items: 0/24
+False alarms on clean items: 0/12
 

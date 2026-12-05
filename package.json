@@ -8,19 +8,32 @@
     "node": ">=20"
   },
   "scripts": {
-    "audit": "tsx src/cli.ts",
+    "audit": "tsx src/cli.ts --demo",
     "audit:live": "tsx src/cli.ts --live",
     "test": "vitest run",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "audit:en": "tsx src/cli.ts --demo en"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.17.0",
-    "zod": "^4.6.7"
+    "zod": "^4.6.7",
+    "tsx": "^4.23.15"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
-    "tsx": "^4.23.15",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"
-  }
+  },
+  "bin": {
+    "blind-solver-eval": "bin/blind-solver-eval.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "data",
+    "examples",
+    "README.md",
+    "CASE_STUDY.md",
+    "LICENSE"
+  ]
 }

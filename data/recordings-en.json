@@ -1,0 +1,586 @@
+{
+  "recordedAt": "2026-12-06",
+  "method": "Each solver was a separate Claude agent session that could read only its own view file (no key, no planted info). Options-only solver saw no stems. After recording, one distractor in q01 (\"by\") was replaced with \"in\" because a reviewer judged \"by the weekend\" defensible; no solver had chosen it.",
+  "full": [
+    {
+      "name": "solver-a",
+      "model": "Claude Sonnet (agent session)",
+      "answers": [
+        {
+          "id": "q01",
+          "choice": 2,
+          "multipleCorrect": true,
+          "acceptable": [
+            1,
+            2
+          ],
+          "note": "at (BrE) / on (AmE) the weekend"
+        },
+        {
+          "id": "q02",
+          "choice": 0,
+          "multipleCorrect": false,
+          "acceptable": [
+            0
+          ],
+          "note": "only relevant answer"
+        },
+        {
+          "id": "q03",
+          "choice": 0,
+          "multipleCorrect": false,
+          "acceptable": [
+            0
+          ],
+          "note": "comparative"
+        },
+        {
+          "id": "q04",
+          "choice": 3,
+          "multipleCorrect": false,
+          "acceptable": [
+            3
+          ],
+          "note": "present perfect, third person"
+        },
+        {
+          "id": "q05",
+          "choice": 0,
+          "multipleCorrect": false,
+          "acceptable": [
+            0
+          ],
+          "note": "prohibition"
+        },
+        {
+          "id": "q06",
+          "choice": 3,
+          "multipleCorrect": false,
+          "acceptable": [
+            3
+          ],
+          "note": "reported question, backshift"
+        },
+        {
+          "id": "q07",
+          "choice": 0,
+          "multipleCorrect": false,
+          "acceptable": [
+            0
+          ],
+          "note": "good at"
+        },
+        {
+          "id": "q08",
+          "choice": 0,
+          "multipleCorrect": false,
+          "acceptable": [
+            0
+          ],
+          "note": "interested in"
+        },
+        {
+          "id": "q09",
+          "choice": 3,
+          "multipleCorrect": false,
+          "acceptable": [
+            3
+          ],
+          "note": "since + point in time"
+        },
+        {
+          "id": "q10",
+          "choice": 2,
+          "multipleCorrect": true,
+          "acceptable": [
+            1,
+            2
+          ],
+          "note": "will go and am going both fine"
+        },
+        {
+          "id": "q11",
+          "choice": 3,
+          "multipleCorrect": false,
+          "acceptable": [
+            3
+          ],
+          "note": "because of + noun"
+        },
+        {
+          "id": "q12",
+          "choice": 3,
+          "multipleCorrect": false,
+          "acceptable": [
+            3
+          ],
+          "note": "much with uncountable negative"
+        },
+        {
+          "id": "q13",
+          "choice": 1,
+          "multipleCorrect": false,
+          "acceptable": [
+            1
+          ],
+          "note": "only relevant answer"
+        },
+        {
+          "id": "q14",
+          "choice": 2,
+          "multipleCorrect": true,
+          "acceptable": [
+            1,
+            2
+          ],
+          "note": "who and that both acceptable"
+        },
+        {
+          "id": "q15",
+          "choice": 1,
+          "multipleCorrect": true,
+          "acceptable": [
+            1,
+            2
+          ],
+          "note": "started playing or to play"
+        },
+        {
+          "id": "q16",
+          "choice": 1,
+          "multipleCorrect": false,
+          "acceptable": [
+            1
+          ],
+          "note": "only relevant answer"
+        },
+        {
+          "id": "q17",
+          "choice": 1,
+          "multipleCorrect": false,
+          "acceptable": [
+            1
+          ],
+          "note": "look forward to + gerund"
+        },
+        {
+          "id": "q18",
+          "choice": 3,
+          "multipleCorrect": false,
+          "acceptable": [
+            3
+          ],
+          "note": "present simple third person"
+        },
+        {
+          "id": "q19",
+          "choice": 3,
+          "multipleCorrect": false,
+          "acceptable": [
+            3
+          ],
+          "note": "embedded question word order"
+        },
+        {
+          "id": "q20",
+          "choice": 2,
+          "multipleCorrect": false,
+          "acceptable": [
+            2
+          ],
+          "note": "past passive"
+        },
+        {
+          "id": "q21",
+          "choice": 1,
+          "multipleCorrect": false,
+          "acceptable": [
+            1
+          ],
+          "note": "only relevant answer"
+        },
+        {
+          "id": "q22",
+          "choice": 0,
+          "multipleCorrect": false,
+          "acceptable": [
+            0
+          ],
+          "note": "superlative best"
+        },
+        {
+          "id": "q23",
+          "choice": 1,
+          "multipleCorrect": false,
+          "acceptable": [
+            1
+          ],
+          "note": "second conditional were"
+        },
+        {
+          "id": "q24",
+          "choice": 1,
+          "multipleCorrect": false,
+          "acceptable": [
+            1
+          ],
+          "note": "past perfect"
+        }
+      ]
+    },
+    {
+      "name": "solver-b",
+      "model": "Claude Opus (agent session)",
+      "answers": [
+        {
+          "id": "q01",
+          "choice": 1,
+          "multipleCorrect": true,
+          "acceptable": [
+            1,
+            2
+          ],
+          "note": "on (AmE) and at (BrE) the weekend both standard"
+        },
+        {
+          "id": "q02",
+          "choice": 0,
+          "multipleCorrect": false,
+          "acceptable": [
+            0
+          ],
+          "note": "only relevant answer"
+        },
+        {
+          "id": "q03",
+          "choice": 0,
+          "multipleCorrect": false,
+          "acceptable": [
+            0
+          ],
+          "note": "comparative with than"
+        },
+        {
+          "id": "q04",
+          "choice": 3,
+          "multipleCorrect": false,
+          "acceptable": [
+            3
+          ],
+          "note": "present perfect, third person"
+        },
+        {
+          "id": "q05",
+          "choice": 0,
+          "multipleCorrect": false,
+          "acceptable": [
+            0
+          ],
+          "note": "prohibition"
+        },
+        {
+          "id": "q06",
+          "choice": 3,
+          "multipleCorrect": false,
+          "acceptable": [
+            3
+          ],
+          "note": "reported question, no inversion, backshift"
+        },
+        {
+          "id": "q07",
+          "choice": 0,
+          "multipleCorrect": false,
+          "acceptable": [
+            0
+          ],
+          "note": "good at"
+        },
+        {
+          "id": "q08",
+          "choice": 0,
+          "multipleCorrect": false,
+          "acceptable": [
+            0
+          ],
+          "note": "interested in"
+        },
+        {
+          "id": "q09",
+          "choice": 3,
+          "multipleCorrect": false,
+          "acceptable": [
+            3
+          ],
+          "note": "since + point in time"
+        },
+        {
+          "id": "q10",
+          "choice": 2,
+          "multipleCorrect": true,
+          "acceptable": [
+            1,
+            2
+          ],
+          "note": "am going best; will go also grammatical"
+        },
+        {
+          "id": "q11",
+          "choice": 3,
+          "multipleCorrect": false,
+          "acceptable": [
+            3
+          ],
+          "note": "because of + noun"
+        },
+        {
+          "id": "q12",
+          "choice": 3,
+          "multipleCorrect": false,
+          "acceptable": [
+            3
+          ],
+          "note": "uncountable negative: much"
+        },
+        {
+          "id": "q13",
+          "choice": 1,
+          "multipleCorrect": false,
+          "acceptable": [
+            1
+          ],
+          "note": "only reason answer"
+        },
+        {
+          "id": "q14",
+          "choice": 2,
+          "multipleCorrect": true,
+          "acceptable": [
+            1,
+            2
+          ],
+          "note": "who and that both fine for people"
+        },
+        {
+          "id": "q15",
+          "choice": 1,
+          "multipleCorrect": true,
+          "acceptable": [
+            1,
+            2
+          ],
+          "note": "start takes gerund or infinitive"
+        },
+        {
+          "id": "q16",
+          "choice": 1,
+          "multipleCorrect": false,
+          "acceptable": [
+            1
+          ],
+          "note": "only job answer"
+        },
+        {
+          "id": "q17",
+          "choice": 1,
+          "multipleCorrect": false,
+          "acceptable": [
+            1
+          ],
+          "note": "look forward to + -ing"
+        },
+        {
+          "id": "q18",
+          "choice": 3,
+          "multipleCorrect": false,
+          "acceptable": [
+            3
+          ],
+          "note": "present simple third person"
+        },
+        {
+          "id": "q19",
+          "choice": 3,
+          "multipleCorrect": false,
+          "acceptable": [
+            3
+          ],
+          "note": "embedded question, no inversion"
+        },
+        {
+          "id": "q20",
+          "choice": 2,
+          "multipleCorrect": false,
+          "acceptable": [
+            2
+          ],
+          "note": "past passive"
+        },
+        {
+          "id": "q21",
+          "choice": 1,
+          "multipleCorrect": false,
+          "acceptable": [
+            1
+          ],
+          "note": "only place answer"
+        },
+        {
+          "id": "q22",
+          "choice": 0,
+          "multipleCorrect": false,
+          "acceptable": [
+            0
+          ],
+          "note": "superlative with ever"
+        },
+        {
+          "id": "q23",
+          "choice": 1,
+          "multipleCorrect": false,
+          "acceptable": [
+            1
+          ],
+          "note": "second conditional were"
+        },
+        {
+          "id": "q24",
+          "choice": 1,
+          "multipleCorrect": false,
+          "acceptable": [
+            1
+          ],
+          "note": "past perfect with by the time"
+        }
+      ]
+    }
+  ],
+  "optionsOnly": [
+    {
+      "name": "options-only",
+      "model": "Claude Sonnet (agent session)",
+      "answers": [
+        {
+          "id": "q01",
+          "choice": 0,
+          "note": "for is common"
+        },
+        {
+          "id": "q02",
+          "choice": 0,
+          "note": "longest, distinct answer"
+        },
+        {
+          "id": "q03",
+          "choice": 2,
+          "note": "the tallest"
+        },
+        {
+          "id": "q04",
+          "choice": 0,
+          "note": "have lost"
+        },
+        {
+          "id": "q05",
+          "choice": 0,
+          "note": "mustn't"
+        },
+        {
+          "id": "q06",
+          "choice": 2,
+          "note": "is it tag"
+        },
+        {
+          "id": "q07",
+          "choice": 2,
+          "note": "in"
+        },
+        {
+          "id": "q08",
+          "choice": 0,
+          "note": "in"
+        },
+        {
+          "id": "q09",
+          "choice": 3,
+          "note": "since"
+        },
+        {
+          "id": "q10",
+          "choice": 2,
+          "note": "am going"
+        },
+        {
+          "id": "q11",
+          "choice": 0,
+          "note": "although"
+        },
+        {
+          "id": "q12",
+          "choice": 1,
+          "note": "a few"
+        },
+        {
+          "id": "q13",
+          "choice": 1,
+          "note": "longest, why answer"
+        },
+        {
+          "id": "q14",
+          "choice": 2,
+          "note": "who"
+        },
+        {
+          "id": "q15",
+          "choice": 3,
+          "note": "play"
+        },
+        {
+          "id": "q16",
+          "choice": 1,
+          "note": "longest, distinct"
+        },
+        {
+          "id": "q17",
+          "choice": 2,
+          "note": "be seen"
+        },
+        {
+          "id": "q18",
+          "choice": 2,
+          "note": "going"
+        },
+        {
+          "id": "q19",
+          "choice": 3,
+          "note": "is"
+        },
+        {
+          "id": "q20",
+          "choice": 2,
+          "note": "was sent"
+        },
+        {
+          "id": "q21",
+          "choice": 1,
+          "note": "longest, distinct"
+        },
+        {
+          "id": "q22",
+          "choice": 3,
+          "note": "better"
+        },
+        {
+          "id": "q23",
+          "choice": 0,
+          "note": "been"
+        },
+        {
+          "id": "q24",
+          "choice": 1,
+          "note": "had started"
+        }
+      ]
+    }
+  ]
+}

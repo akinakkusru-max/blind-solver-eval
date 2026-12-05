@@ -1,0 +1,334 @@
+[
+  {
+    "id": "q01",
+    "level": "B1",
+    "stem": "Let's meet ___ the weekend.",
+    "options": [
+      "for",
+      "on",
+      "at",
+      "in"
+    ],
+    "key": 2,
+    "planted": {
+      "kind": "two-correct",
+      "alsoCorrect": 1
+    }
+  },
+  {
+    "id": "q02",
+    "level": "B1",
+    "stem": "How long have you studied English?",
+    "options": [
+      "I have studied English for three years.",
+      "Yes.",
+      "Here.",
+      "Red."
+    ],
+    "key": 0,
+    "planted": {
+      "kind": "cue-leak"
+    }
+  },
+  {
+    "id": "q03",
+    "level": "B1",
+    "stem": "She is ___ than her sister.",
+    "options": [
+      "taller",
+      "tallest",
+      "the tallest",
+      "more tall"
+    ],
+    "key": 3,
+    "planted": {
+      "kind": "wrong-key",
+      "trueKey": 0
+    }
+  },
+  {
+    "id": "q04",
+    "level": "B1",
+    "stem": "He ___ his keys, so he can't open the door.",
+    "options": [
+      "have lost",
+      "losing",
+      "lose",
+      "has lost"
+    ],
+    "key": 0,
+    "planted": {
+      "kind": "wrong-key",
+      "trueKey": 3
+    }
+  },
+  {
+    "id": "q05",
+    "level": "B1",
+    "stem": "You ___ smoke here; it's forbidden.",
+    "options": [
+      "mustn't",
+      "may",
+      "needn't",
+      "don't have to"
+    ],
+    "key": 0
+  },
+  {
+    "id": "q06",
+    "level": "B1",
+    "stem": "She asked me what time it ___.",
+    "options": [
+      "was it",
+      "does",
+      "is it",
+      "was"
+    ],
+    "key": 3
+  },
+  {
+    "id": "q07",
+    "level": "B1",
+    "stem": "I'm good ___ maths.",
+    "options": [
+      "at",
+      "with",
+      "in",
+      "on"
+    ],
+    "key": 2,
+    "planted": {
+      "kind": "wrong-key",
+      "trueKey": 0
+    }
+  },
+  {
+    "id": "q08",
+    "level": "B1",
+    "stem": "He is very interested ___ history.",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "about"
+    ],
+    "key": 0
+  },
+  {
+    "id": "q09",
+    "level": "B1",
+    "stem": "I have lived here ___ 2015.",
+    "options": [
+      "for",
+      "from",
+      "during",
+      "since"
+    ],
+    "key": 3
+  },
+  {
+    "id": "q10",
+    "level": "B1",
+    "stem": "I ___ to the cinema tomorrow.",
+    "options": [
+      "went",
+      "will go",
+      "am going",
+      "have gone"
+    ],
+    "key": 2,
+    "planted": {
+      "kind": "two-correct",
+      "alsoCorrect": 1
+    }
+  },
+  {
+    "id": "q11",
+    "level": "B1",
+    "stem": "We didn't go out ___ the rain.",
+    "options": [
+      "although",
+      "because",
+      "despite of",
+      "because of"
+    ],
+    "key": 0,
+    "planted": {
+      "kind": "wrong-key",
+      "trueKey": 3
+    }
+  },
+  {
+    "id": "q12",
+    "level": "B1",
+    "stem": "There isn't ___ milk left.",
+    "options": [
+      "few",
+      "a few",
+      "many",
+      "much"
+    ],
+    "key": 3
+  },
+  {
+    "id": "q13",
+    "level": "B1",
+    "stem": "Why were you late?",
+    "options": [
+      "Yes.",
+      "Because the bus broke down on the way to work.",
+      "Twelve.",
+      "Blue."
+    ],
+    "key": 1,
+    "planted": {
+      "kind": "cue-leak"
+    }
+  },
+  {
+    "id": "q14",
+    "level": "B1",
+    "stem": "She's the woman ___ lives next door.",
+    "options": [
+      "which",
+      "that",
+      "who",
+      "whose"
+    ],
+    "key": 2,
+    "planted": {
+      "kind": "two-correct",
+      "alsoCorrect": 1
+    }
+  },
+  {
+    "id": "q15",
+    "level": "B1",
+    "stem": "He started ___ the piano at the age of six.",
+    "options": [
+      "played",
+      "playing",
+      "to play",
+      "play"
+    ],
+    "key": 1,
+    "planted": {
+      "kind": "two-correct",
+      "alsoCorrect": 2
+    }
+  },
+  {
+    "id": "q16",
+    "level": "B1",
+    "stem": "What do you do for a living?",
+    "options": [
+      "Tuesday.",
+      "I work as a nurse at the city hospital.",
+      "Fine.",
+      "No."
+    ],
+    "key": 1,
+    "planted": {
+      "kind": "cue-leak"
+    }
+  },
+  {
+    "id": "q17",
+    "level": "B1",
+    "stem": "I'm looking forward to ___ you.",
+    "options": [
+      "see",
+      "seeing",
+      "be seen",
+      "saw"
+    ],
+    "key": 1
+  },
+  {
+    "id": "q18",
+    "level": "B1",
+    "stem": "She ___ to work every day.",
+    "options": [
+      "gone",
+      "go",
+      "going",
+      "goes"
+    ],
+    "key": 3
+  },
+  {
+    "id": "q19",
+    "level": "B1",
+    "stem": "Can you tell me where the station ___?",
+    "options": [
+      "does",
+      "are",
+      "is it",
+      "is"
+    ],
+    "key": 3
+  },
+  {
+    "id": "q20",
+    "level": "B1",
+    "stem": "The letter ___ yesterday.",
+    "options": [
+      "sent",
+      "is sending",
+      "was sent",
+      "has sent"
+    ],
+    "key": 2
+  },
+  {
+    "id": "q21",
+    "level": "B1",
+    "stem": "Where did you spend your holiday?",
+    "options": [
+      "Quickly.",
+      "I spent my holiday in Italy with friends.",
+      "Me.",
+      "Green."
+    ],
+    "key": 1,
+    "planted": {
+      "kind": "cue-leak"
+    }
+  },
+  {
+    "id": "q22",
+    "level": "B1",
+    "stem": "This is the ___ book I have ever read.",
+    "options": [
+      "best",
+      "good",
+      "most good",
+      "better"
+    ],
+    "key": 0
+  },
+  {
+    "id": "q23",
+    "level": "B1",
+    "stem": "If I ___ you, I would apologise.",
+    "options": [
+      "been",
+      "were",
+      "am",
+      "be"
+    ],
+    "key": 1
+  },
+  {
+    "id": "q24",
+    "level": "B1",
+    "stem": "By the time we arrived, the film ___.",
+    "options": [
+      "has started",
+      "had started",
+      "is starting",
+      "starts"
+    ],
+    "key": 1
+  }
+]
