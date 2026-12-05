@@ -86,7 +86,9 @@ const seeded = items.some((it) => it.planted);
 const title = { live: 'Audit report (live)', replay: 'Audit report (replay)', rules: 'Audit report (rules only)' }[mode];
 const md = renderReport(result, seeded && mode !== 'rules' ? scoreAgainstPlanted(items, result) : undefined, title);
 
-const out = value('out') ?? (mode === 'live' ? `reports/live-${Date.now()}.md` : `reports/${mode}.md`);
+// Each demo language gets its own report file, so running one never overwrites the other.
+const demoSuffix = demoLang === 'en' ? '-en' : '';
+const out = value('out') ?? (mode === 'live' ? `reports/live-${Date.now()}.md` : `reports/${mode}${demoSuffix}.md`);
 mkdirSync(dirname(out), { recursive: true });
 writeFileSync(out, md + '\n');
 console.log(md);
