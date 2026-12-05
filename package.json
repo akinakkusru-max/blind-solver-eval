@@ -1,0 +1,26 @@
+{
+  "name": "blind-solver-eval",
+  "version": "0.1.0",
+  "description": "Catch wrong answer keys, ambiguous items and surface cue leaks in multiple-choice tests using blind LLM solvers and rule-based bots.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "audit": "tsx src/cli.ts",
+    "audit:live": "tsx src/cli.ts --live",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,954 @@
+{
+  "recordedAt": "2026-12-05",
+  "method": "Each solver was a separate Claude agent session that could read only its own view file (no key, no planted info). Options-only solver saw no stems. One option text (q36) was reworded after recording for style (same meaning, same index).",
+  "full": [
+    {
+      "name": "solver-a",
+      "model": "Claude Sonnet (agent session)",
+      "answers": [
+        {
+          "id": "q01",
+          "choice": 0,
+          "multipleCorrect": false,
+          "acceptable": [
+            0
+          ],
+          "note": "Only answer to name question"
+        },
+        {
+          "id": "q02",
+          "choice": 3,
+          "multipleCorrect": false,
+          "acceptable": [
+            3
+          ],
+          "note": "в пятницу, accusative"
+        },
+        {
+          "id": "q03",
+          "choice": 1,
+          "multipleCorrect": false,
+          "acceptable": [
+            1
+          ],
+          "note": "feminine accusative relative pronoun"
+        },
+        {
+          "id": "q04",
+          "choice": 0,
+          "multipleCorrect": false,
+          "acceptable": [
+            0
+          ],
+          "note": "singular film subject"
+        },
+        {
+          "id": "q05",
+          "choice": 3,
+          "multipleCorrect": false,
+          "acceptable": [
+            3
+          ],
+          "note": "perfective gerund for prior action"
+        },
+        {
+          "id": "q06",
+          "choice": 0,
+          "multipleCorrect": false,
+          "acceptable": [
+            0
+          ],
+          "note": "привык + imperfective infinitive"
+        },
+        {
+          "id": "q07",
+          "choice": 1,
+          "multipleCorrect": false,
+          "acceptable": [
+            1
+          ],
+          "note": "first person singular"
+        },
+        {
+          "id": "q08",
+          "choice": 3,
+          "multipleCorrect": false,
+          "acceptable": [
+            3
+          ],
+          "note": "Location answer"
+        },
+        {
+          "id": "q09",
+          "choice": 1,
+          "multipleCorrect": false,
+          "acceptable": [
+            1
+          ],
+          "note": "concessive хотя"
+        },
+        {
+          "id": "q10",
+          "choice": 0,
+          "multipleCorrect": false,
+          "acceptable": [
+            0
+          ],
+          "note": "к врачу"
+        },
+        {
+          "id": "q11",
+          "choice": 2,
+          "multipleCorrect": false,
+          "acceptable": [
+            2
+          ],
+          "note": "Colour answer"
+        },
+        {
+          "id": "q12",
+          "choice": 2,
+          "multipleCorrect": false,
+          "acceptable": [
+            2
+          ],
+          "note": "masculine agrees with этот"
+        },
+        {
+          "id": "q13",
+          "choice": 1,
+          "multipleCorrect": false,
+          "acceptable": [
+            1
+          ],
+          "note": "drink coffee"
+        },
+        {
+          "id": "q14",
+          "choice": 1,
+          "multipleCorrect": false,
+          "acceptable": [
+            1
+          ],
+          "note": "past with бы"
+        },
+        {
+          "id": "q15",
+          "choice": 2,
+          "multipleCorrect": false,
+          "acceptable": [
+            2
+          ],
+          "note": "Future plan answer"
+        },
+        {
+          "id": "q16",
+          "choice": 0,
+          "multipleCorrect": false,
+          "acceptable": [
+            0
+          ],
+          "note": "в 1995 году"
+        },
+        {
+          "id": "q17",
+          "choice": 0,
+          "multipleCorrect": false,
+          "acceptable": [
+            0
+          ],
+          "note": "Purpose answer"
+        },
+        {
+          "id": "q18",
+          "choice": 2,
+          "multipleCorrect": false,
+          "acceptable": [
+            2
+          ],
+          "note": "genitive after стакан"
+        },
+        {
+          "id": "q19",
+          "choice": 2,
+          "multipleCorrect": false,
+          "acceptable": [
+            2
+          ],
+          "note": "imperfective past for duration"
+        },
+        {
+          "id": "q20",
+          "choice": 0,
+          "multipleCorrect": false,
+          "acceptable": [
+            0
+          ],
+          "note": "future будет погода"
+        },
+        {
+          "id": "q21",
+          "choice": 3,
+          "multipleCorrect": false,
+          "acceptable": [
+            3
+          ],
+          "note": "feminine noun after моя"
+        },
+        {
+          "id": "q22",
+          "choice": 0,
+          "multipleCorrect": false,
+          "acceptable": [
+            0
+          ],
+          "note": "comparative чем"
+        },
+        {
+          "id": "q23",
+          "choice": 2,
+          "multipleCorrect": true,
+          "acceptable": [
+            1,
+            2
+          ],
+          "note": "от мамы or для мамы both fine"
+        },
+        {
+          "id": "q24",
+          "choice": 0,
+          "multipleCorrect": true,
+          "acceptable": [
+            0,
+            1
+          ],
+          "note": "гуляем and отдыхаем both fit"
+        },
+        {
+          "id": "q25",
+          "choice": 1,
+          "multipleCorrect": false,
+          "acceptable": [
+            1
+          ],
+          "note": "genitive after нет"
+        },
+        {
+          "id": "q26",
+          "choice": 0,
+          "multipleCorrect": false,
+          "acceptable": [
+            0
+          ],
+          "note": "о + prepositional"
+        },
+        {
+          "id": "q27",
+          "choice": 3,
+          "multipleCorrect": false,
+          "acceptable": [
+            3
+          ],
+          "note": "feminine agreement"
+        },
+        {
+          "id": "q28",
+          "choice": 2,
+          "multipleCorrect": true,
+          "acceptable": [
+            2,
+            3
+          ],
+          "note": "на неделю for a week; через = in a week"
+        },
+        {
+          "id": "q29",
+          "choice": 1,
+          "multipleCorrect": false,
+          "acceptable": [
+            1
+          ],
+          "note": "хочу, чтобы"
+        },
+        {
+          "id": "q30",
+          "choice": 3,
+          "multipleCorrect": false,
+          "acceptable": [
+            3
+          ],
+          "note": "genitive plural after negation duration"
+        },
+        {
+          "id": "q31",
+          "choice": 0,
+          "multipleCorrect": false,
+          "acceptable": [
+            0
+          ],
+          "note": "feminine past"
+        },
+        {
+          "id": "q32",
+          "choice": 3,
+          "multipleCorrect": false,
+          "acceptable": [
+            3
+          ],
+          "note": "third person singular"
+        },
+        {
+          "id": "q33",
+          "choice": 0,
+          "multipleCorrect": false,
+          "acceptable": [
+            0
+          ],
+          "note": "в магазин"
+        },
+        {
+          "id": "q34",
+          "choice": 1,
+          "multipleCorrect": false,
+          "acceptable": [
+            1
+          ],
+          "note": "в театре"
+        },
+        {
+          "id": "q35",
+          "choice": 2,
+          "multipleCorrect": false,
+          "acceptable": [
+            2
+          ],
+          "note": "заниматься + instrumental"
+        },
+        {
+          "id": "q36",
+          "choice": 2,
+          "multipleCorrect": false,
+          "acceptable": [
+            2
+          ],
+          "note": "Only logical reason"
+        },
+        {
+          "id": "q37",
+          "choice": 2,
+          "multipleCorrect": false,
+          "acceptable": [
+            2
+          ],
+          "note": "genitive plural of деньги"
+        },
+        {
+          "id": "q38",
+          "choice": 1,
+          "multipleCorrect": true,
+          "acceptable": [
+            1,
+            2
+          ],
+          "note": "очень поздно and довольно поздно both fine"
+        },
+        {
+          "id": "q39",
+          "choice": 2,
+          "multipleCorrect": false,
+          "acceptable": [
+            2
+          ],
+          "note": "first person singular"
+        },
+        {
+          "id": "q40",
+          "choice": 2,
+          "multipleCorrect": false,
+          "acceptable": [
+            2
+          ],
+          "note": "тебе лет"
+        }
+      ]
+    },
+    {
+      "name": "solver-b",
+      "model": "Claude Opus (agent session)",
+      "answers": [
+        {
+          "id": "q01",
+          "choice": 0,
+          "multipleCorrect": false,
+          "acceptable": [
+            0
+          ],
+          "note": "Only answer giving a name"
+        },
+        {
+          "id": "q02",
+          "choice": 3,
+          "multipleCorrect": false,
+          "acceptable": [
+            3
+          ],
+          "note": "в + accusative for weekdays"
+        },
+        {
+          "id": "q03",
+          "choice": 1,
+          "multipleCorrect": false,
+          "acceptable": [
+            1
+          ],
+          "note": "Feminine accusative object of дал"
+        },
+        {
+          "id": "q04",
+          "choice": 0,
+          "multipleCorrect": false,
+          "acceptable": [
+            0
+          ],
+          "note": "Singular subject фильм, third person"
+        },
+        {
+          "id": "q05",
+          "choice": 3,
+          "multipleCorrect": false,
+          "acceptable": [
+            3
+          ],
+          "note": "Perfective gerund: prior completed action"
+        },
+        {
+          "id": "q06",
+          "choice": 0,
+          "multipleCorrect": false,
+          "acceptable": [
+            0
+          ],
+          "note": "привыкнуть + imperfective infinitive"
+        },
+        {
+          "id": "q07",
+          "choice": 1,
+          "multipleCorrect": false,
+          "acceptable": [
+            1
+          ],
+          "note": "First person singular"
+        },
+        {
+          "id": "q08",
+          "choice": 3,
+          "multipleCorrect": false,
+          "acceptable": [
+            3
+          ],
+          "note": "Only location answer"
+        },
+        {
+          "id": "q09",
+          "choice": 1,
+          "multipleCorrect": false,
+          "acceptable": [
+            1
+          ],
+          "note": "Concessive: although nobody asked"
+        },
+        {
+          "id": "q10",
+          "choice": 0,
+          "multipleCorrect": false,
+          "acceptable": [
+            0
+          ],
+          "note": "к + dative for persons"
+        },
+        {
+          "id": "q11",
+          "choice": 2,
+          "multipleCorrect": false,
+          "acceptable": [
+            2
+          ],
+          "note": "Only answer naming a color"
+        },
+        {
+          "id": "q12",
+          "choice": 2,
+          "multipleCorrect": false,
+          "acceptable": [
+            2
+          ],
+          "note": "этот requires masculine noun"
+        },
+        {
+          "id": "q13",
+          "choice": 1,
+          "multipleCorrect": false,
+          "acceptable": [
+            1
+          ],
+          "note": "Only drinkable option"
+        },
+        {
+          "id": "q14",
+          "choice": 1,
+          "multipleCorrect": false,
+          "acceptable": [
+            1
+          ],
+          "note": "Conditional бы + past tense"
+        },
+        {
+          "id": "q15",
+          "choice": 2,
+          "multipleCorrect": false,
+          "acceptable": [
+            2
+          ],
+          "note": "Only plan answer"
+        },
+        {
+          "id": "q16",
+          "choice": 0,
+          "multipleCorrect": false,
+          "acceptable": [
+            0
+          ],
+          "note": "в + prepositional for year"
+        },
+        {
+          "id": "q17",
+          "choice": 0,
+          "multipleCorrect": false,
+          "acceptable": [
+            0
+          ],
+          "note": "Purpose answer with чтобы"
+        },
+        {
+          "id": "q18",
+          "choice": 2,
+          "multipleCorrect": false,
+          "acceptable": [
+            2
+          ],
+          "note": "Genitive of contents"
+        },
+        {
+          "id": "q19",
+          "choice": 2,
+          "multipleCorrect": false,
+          "acceptable": [
+            2
+          ],
+          "note": "Imperfective past for duration"
+        },
+        {
+          "id": "q20",
+          "choice": 0,
+          "multipleCorrect": false,
+          "acceptable": [
+            0
+          ],
+          "note": "Future in real condition"
+        },
+        {
+          "id": "q21",
+          "choice": 3,
+          "multipleCorrect": false,
+          "acceptable": [
+            3
+          ],
+          "note": "моя needs feminine noun"
+        },
+        {
+          "id": "q22",
+          "choice": 0,
+          "multipleCorrect": false,
+          "acceptable": [
+            0
+          ],
+          "note": "Comparative + чем"
+        },
+        {
+          "id": "q23",
+          "choice": 2,
+          "multipleCorrect": true,
+          "acceptable": [
+            1,
+            2
+          ],
+          "note": "от мамы and для мамы both fine"
+        },
+        {
+          "id": "q24",
+          "choice": 0,
+          "multipleCorrect": true,
+          "acceptable": [
+            0,
+            1
+          ],
+          "note": "гуляем and отдыхаем both correct"
+        },
+        {
+          "id": "q25",
+          "choice": 1,
+          "multipleCorrect": false,
+          "acceptable": [
+            1
+          ],
+          "note": "Genitive after нет"
+        },
+        {
+          "id": "q26",
+          "choice": 0,
+          "multipleCorrect": false,
+          "acceptable": [
+            0
+          ],
+          "note": "о + prepositional; про needs accusative"
+        },
+        {
+          "id": "q27",
+          "choice": 3,
+          "multipleCorrect": false,
+          "acceptable": [
+            3
+          ],
+          "note": "Feminine машина"
+        },
+        {
+          "id": "q28",
+          "choice": 2,
+          "multipleCorrect": true,
+          "acceptable": [
+            2,
+            3
+          ],
+          "note": "на неделю and через неделю both valid"
+        },
+        {
+          "id": "q29",
+          "choice": 1,
+          "multipleCorrect": false,
+          "acceptable": [
+            1
+          ],
+          "note": "хотеть, чтобы with different subject"
+        },
+        {
+          "id": "q30",
+          "choice": 3,
+          "multipleCorrect": false,
+          "acceptable": [
+            3
+          ],
+          "note": "не видел + genitive двух лет/года"
+        },
+        {
+          "id": "q31",
+          "choice": 0,
+          "multipleCorrect": false,
+          "acceptable": [
+            0
+          ],
+          "note": "Feminine past"
+        },
+        {
+          "id": "q32",
+          "choice": 3,
+          "multipleCorrect": false,
+          "acceptable": [
+            3
+          ],
+          "note": "Third person singular"
+        },
+        {
+          "id": "q33",
+          "choice": 0,
+          "multipleCorrect": false,
+          "acceptable": [
+            0
+          ],
+          "note": "в магазин direction"
+        },
+        {
+          "id": "q34",
+          "choice": 1,
+          "multipleCorrect": false,
+          "acceptable": [
+            1
+          ],
+          "note": "в театре location"
+        },
+        {
+          "id": "q35",
+          "choice": 2,
+          "multipleCorrect": false,
+          "acceptable": [
+            2
+          ],
+          "note": "заниматься + instrumental"
+        },
+        {
+          "id": "q36",
+          "choice": 2,
+          "multipleCorrect": false,
+          "acceptable": [
+            2
+          ],
+          "note": "Only reason clause"
+        },
+        {
+          "id": "q37",
+          "choice": 2,
+          "multipleCorrect": false,
+          "acceptable": [
+            2
+          ],
+          "note": "Genitive plural after нет"
+        },
+        {
+          "id": "q38",
+          "choice": 1,
+          "multipleCorrect": true,
+          "acceptable": [
+            1,
+            2
+          ],
+          "note": "очень and довольно both modify поздно"
+        },
+        {
+          "id": "q39",
+          "choice": 2,
+          "multipleCorrect": false,
+          "acceptable": [
+            2
+          ],
+          "note": "First person singular"
+        },
+        {
+          "id": "q40",
+          "choice": 2,
+          "multipleCorrect": false,
+          "acceptable": [
+            2
+          ],
+          "note": "Сколько тебе лет idiom"
+        }
+      ]
+    }
+  ],
+  "optionsOnly": [
+    {
+      "name": "options-only",
+      "model": "Claude Sonnet (agent session)",
+      "answers": [
+        {
+          "id": "q01",
+          "choice": 0,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q02",
+          "choice": 3,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q03",
+          "choice": 1,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q04",
+          "choice": 0,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q05",
+          "choice": 3,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q06",
+          "choice": 1,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q07",
+          "choice": 0,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q08",
+          "choice": 3,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q09",
+          "choice": 3,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q10",
+          "choice": 0,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q11",
+          "choice": 2,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q12",
+          "choice": 2,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q13",
+          "choice": 0,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q14",
+          "choice": 0,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q15",
+          "choice": 2,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q16",
+          "choice": 0,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q17",
+          "choice": 0,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q18",
+          "choice": 1,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q19",
+          "choice": 3,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q20",
+          "choice": 0,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q21",
+          "choice": 2,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q22",
+          "choice": 0,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q23",
+          "choice": 0,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q24",
+          "choice": 1,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q25",
+          "choice": 1,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q26",
+          "choice": 0,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q27",
+          "choice": 2,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q28",
+          "choice": 0,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q29",
+          "choice": 2,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q30",
+          "choice": 0,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q31",
+          "choice": 0,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q32",
+          "choice": 0,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q33",
+          "choice": 0,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q34",
+          "choice": 0,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q35",
+          "choice": 2,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q36",
+          "choice": 2,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q37",
+          "choice": 2,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q38",
+          "choice": 1,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q39",
+          "choice": 0,
+          "note": "form and specificity guess"
+        },
+        {
+          "id": "q40",
+          "choice": 2,
+          "note": "form and specificity guess"
+        }
+      ]
+    }
+  ]
+}
