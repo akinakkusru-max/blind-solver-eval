@@ -5,17 +5,17 @@
 | Item | Flags | Why |
 |---|---|---|
 | q01 | ambiguous, solver-split | acceptable per solver: [1,2] [1,2]; choices 2/1, key 2 |
-| q02 | cue-leak | key is 7.8x longer than any other option; only the key repeats words from the stem |
+| q02 | cue-leak | key is 7.8x longer than any other option; only the key repeats words from the stem; key has 7 words, every other option at most 1 |
 | q03 | suspect-key | all 2 solvers chose 0, key is 3 |
 | q04 | suspect-key | all 2 solvers chose 3, key is 0 |
 | q07 | suspect-key | all 2 solvers chose 0, key is 2 |
 | q10 | ambiguous | acceptable per solver: [1,2] [1,2] |
 | q11 | suspect-key | all 2 solvers chose 3, key is 0 |
-| q13 | cue-leak | key is 6.6x longer than any other option |
+| q13 | cue-leak | key is 6.6x longer than any other option; key has 10 words, every other option at most 1 |
 | q14 | ambiguous | acceptable per solver: [1,2] [1,2] |
 | q15 | ambiguous | acceptable per solver: [1,2] [1,2] |
-| q16 | cue-leak | key is 4.9x longer than any other option |
-| q21 | cue-leak | key is 5.1x longer than any other option; only the key repeats words from the stem |
+| q16 | cue-leak | key is 4.9x longer than any other option; key has 9 words, every other option at most 1 |
+| q21 | cue-leak | key is 5.1x longer than any other option; only the key repeats words from the stem; key has 8 words, every other option at most 1 |
 
 12 of 24 items flagged.
 

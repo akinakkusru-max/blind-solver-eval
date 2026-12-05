@@ -48,9 +48,18 @@ describe('runAudit', () => {
 });
 
 describe('cueSignals', () => {
-  it('flags a key that is far longer or the only one echoing the stem', () => {
+  it('flags a key that is far longer, echoes the stem and has many more words', () => {
     const leak: Item = { id: 'l', stem: 'Где находится библиотека?', options: ['Я.', 'Библиотека находится на улице Пушкина.', 'Да.', 'Там.'], key: 1 };
-    expect(cueSignals(leak)).toHaveLength(2);
+    expect(cueSignals(leak)).toHaveLength(3);
+  });
+
+  it('word-count rule catches a many-word key that is not much longer in letters', () => {
+    // 'я и ты и он' is 11 letters vs 'спасибо' 7 (only 1.6x, under the length rule),
+    // but 5 words vs 1: still a give-away.
+    const leak: Item = { id: 'w', stem: 'Кто придёт?', options: ['спасибо', 'я и ты и он', 'завтра', 'синий'], key: 1 };
+    const cues = cueSignals(leak);
+    expect(cues).toHaveLength(1);
+    expect(cues[0]).toMatch(/5 words/);
   });
 
   it('stays quiet on balanced inflection options', () => {

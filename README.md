@@ -51,7 +51,7 @@ This finds give-away options only. Finding wrong keys and ambiguous items needs 
 npm install
 npm run audit          # Russian demo, recorded answers, no API key
 npm run audit:en       # English demo
-npm test               # 27 tests, including "break a clean key on purpose, the audit must flag it"
+npm test               # 31 tests, including "break a clean key on purpose, the audit must flag it"
 ```
 
 Live mode calls the Claude API, with two different models as the two solvers:
@@ -76,7 +76,7 @@ npm run audit:live -- your-test.csv
 - **suspect-key**: every solver chose the same option, and it is not the key.
 - **ambiguous**: a solver says more than one option is fully acceptable.
 - **solver-split**: the solvers disagree and at least one rejects the key. Worth a human look.
-- **cue-leak**: the key is at least 2x longer than every other option, or only the key repeats words from the stem.
+- **cue-leak**: the key is at least 2x longer than every other option, has at least 3x as many words as every other option, or is the only option that repeats words from the stem.
 
 The options-only LLM is reported for the whole set, not per item. A model that knows the language can often pick the right inflected form without the stem; that is not a flaw of the item, and treating it as one floods the report with false alarms.
 

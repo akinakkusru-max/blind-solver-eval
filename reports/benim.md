@@ -4,9 +4,9 @@
 
 | Item | Flags | Why |
 |---|---|---|
-| 2 | cue-leak | key is 6.6x longer than any other option |
-| 4 | cue-leak | key is 4.8x longer than any other option; only the key repeats words from the stem |
-| 5 | cue-leak | key is 8.0x longer than any other option; only the key repeats words from the stem |
+| 2 | cue-leak | key is 6.6x longer than any other option; key has 10 words, every other option at most 1 |
+| 4 | cue-leak | key is 4.8x longer than any other option; only the key repeats words from the stem; key has 9 words, every other option at most 1 |
+| 5 | cue-leak | key is 8.0x longer than any other option; only the key repeats words from the stem; key has 7 words, every other option at most 1 |
 
 3 of 5 items flagged.
 

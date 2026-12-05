@@ -48,7 +48,20 @@ export function cueSignals(it: Item): string[] {
   if (keyLen >= LENGTH_GAP * nextLongest) out.push(`key is ${(keyLen / nextLongest).toFixed(1)}x longer than any other option`);
   const overlapBot = surfaceBots.find((b) => b.name === 'stem-overlap')!;
   if (uniqueHit(overlapBot.pick(it), it.key)) out.push('only the key repeats words from the stem');
+  // Word-count gap (idea from the Ders 7 exercise): a key that is a full sentence
+  // among one-word options gives itself away even when its letters are few.
+  const words = it.options.map(wordCount);
+  const keyWords = words[it.key]!;
+  const mostOtherWords = Math.max(...words.filter((_, i) => i !== it.key));
+  if (keyWords >= WORD_GAP * mostOtherWords) out.push(`key has ${keyWords} words, every other option at most ${mostOtherWords}`);
   return out;
+}
+
+/** Key must have at least this many times as many words as every other option. */
+export const WORD_GAP = 3;
+
+export function wordCount(s: string): number {
+  return s.trim().split(/\s+/).filter(Boolean).length;
 }
 
 /**
