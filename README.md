@@ -2,6 +2,8 @@
 
 **Find wrong answer keys, ambiguous items and give-away options in multiple-choice tests before your learners do.**
 
+![Checking a four-question CSV file: the free rules-only check flags the two questions whose right answer gives itself away](https://raw.githubusercontent.com/akinakkusru-max/blind-solver-eval/main/docs/demo.gif)
+
 Answer keys get copied from the wrong source, two options turn out to be correct, and test writers leave cues that let anyone pass without the skill. `blind-solver-eval` audits a test with three independent checks:
 
 | Check | Sees | Catches |
